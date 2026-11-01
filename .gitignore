@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv1/
+desktop.ini
+.idea/workspace.xml
